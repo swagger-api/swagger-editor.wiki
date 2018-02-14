@@ -12,12 +12,11 @@ to acheieve a goal of steadily improving the performance and aligning our selves
 
 ### Ideas
 - Load the YAML into an AST ( stored immutably ), then rework the features to be recursive in design. Then memoize everything.
-
 - Explore rxjs, in case a stream/event based system offers a cleaner/faster way.
 
 
 ### Log
-#### Initial efforts
+#### Initial efforts (2/13/18)
 Lazily resolve the $refs, instead of fully resolving the definition into an immtable map. We can _pull_ in resolved pieces of the defintion from the validators, render ( and other resolvers ).
 - Currently have ( pending release ) UI and resolve using a calling a function ( instead of recieve all the data ) for the piceces of the definition it needs.
 - Currently working on the semantic validators. Which still require all $refs to be fully resolved...
